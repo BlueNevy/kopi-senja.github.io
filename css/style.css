@@ -1,0 +1,73 @@
+* {
+  font-family: "Poppins", sans-serif;
+}
+
+body {
+  padding-top: 0;
+}
+
+/* Navbar */
+#mainNav {
+  background-color: rgba(44, 24, 16, 0.85);
+  transition: background-color 0.3s;
+}
+
+#mainNav .navbar-brand,
+#mainNav .nav-link {
+  color: #fff !important;
+}
+
+#mainNav .nav-link:hover {
+  color: #f0b849 !important;
+}
+
+/* Hero / Jumbotron */
+.masthead {
+  height: 100vh;
+  min-height: 500px;
+  background-image: linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)), url("https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?w=1600");
+  background-size: cover;
+  background-position: center;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Section */
+.page-section {
+  padding: 80px 0;
+}
+
+.section-heading {
+  font-size: 2.2rem;
+  font-weight: 700;
+  color: #2c1810;
+  margin-bottom: 40px;
+  text-transform: uppercase;
+}
+
+/* Menu Card */
+.menu-card img {
+  height: 200px;
+  object-fit: cover;
+}
+
+.menu-card {
+  transition: transform 0.2s;
+  border: none;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+}
+
+.menu-card:hover {
+  transform: translateY(-5px);
+}
+
+/* Footer */
+.footer {
+  background-color: #2c1810;
+}
+
+/* Smooth scroll */
+html {
+  scroll-behavior: smooth;
+}
